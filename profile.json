@@ -1,0 +1,481 @@
+{
+  "editors": [
+    {
+      "id": "ED_CONTROLLER_ST",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-1",
+          "names": {
+            "0": "Not Connected",
+            "1": "Connected"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_out",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-2",
+          "names": {
+            "0": "Not Likely",
+            "1": "Possible Low In North",
+            "2": "Likely"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_storm",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "No Storm",
+            "1": "Minor Storm G1",
+            "2": "Moderate Storm G2",
+            "3": "Strong Storm G3",
+            "4": "Severe Storm G4",
+            "5": "Extreme Storm G5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_pct",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "au_kp",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 9,
+          "step": 0.01,
+          "prec": 2
+        }
+      ]
+    },
+    {
+      "id": "au_worth",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-3",
+          "names": {
+            "0": "No Aurora Expected",
+            "1": "No Too Cloudy",
+            "2": "Maybe",
+            "3": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_best",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-3",
+          "names": {
+            "0": "None",
+            "1": "Tonight",
+            "2": "Tomorrow Night",
+            "3": "In 2 Nights"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_hrs",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 24,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "au_speed",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 3000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "au_bz",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "au_min",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 0,
+          "max": 300,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "au_flarenum",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 99.9,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "au_surge",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-3",
+          "names": {
+            "0": "Quiet",
+            "1": "Building",
+            "2": "Surge Likely",
+            "3": "No Data"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_rscale",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "No Radio Blackout",
+            "1": "Minor R1",
+            "2": "Moderate R2",
+            "3": "Strong R3",
+            "4": "Severe R4",
+            "5": "Extreme R5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_sscale",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "No Radiation Storm",
+            "1": "Minor S1",
+            "2": "Moderate S2",
+            "3": "Strong S3",
+            "4": "Severe S4",
+            "5": "Extreme S5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_flare",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-4",
+          "names": {
+            "0": "A Quiet",
+            "1": "B Small",
+            "2": "C Medium",
+            "3": "M Strong",
+            "4": "X Major"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_clock",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-1440",
+          "names": {
+            "0": "12∶00 AM",
+            "60": "1∶00 AM",
+            "120": "2∶00 AM",
+            "180": "3∶00 AM",
+            "240": "4∶00 AM",
+            "300": "5∶00 AM",
+            "360": "6∶00 AM",
+            "420": "7∶00 AM",
+            "480": "8∶00 AM",
+            "540": "9∶00 AM",
+            "600": "10∶00 AM",
+            "660": "11∶00 AM",
+            "720": "12∶00 PM",
+            "780": "1∶00 PM",
+            "840": "2∶00 PM",
+            "900": "3∶00 PM",
+            "960": "4∶00 PM",
+            "1020": "5∶00 PM",
+            "1080": "6∶00 PM",
+            "1140": "7∶00 PM",
+            "1200": "8∶00 PM",
+            "1260": "9∶00 PM",
+            "1320": "10∶00 PM",
+            "1380": "11∶00 PM",
+            "1440": "None"
+          }
+        }
+      ]
+    }
+  ],
+  "nodedefs": [
+    {
+      "id": "controller",
+      "name": "AuroraWatch",
+      "icon": "GenericCtl",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "ED_CONTROLLER_ST"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "REFRESH",
+            "name": "Update Now",
+            "native": "false"
+          },
+          {
+            "id": "TESTALERT",
+            "name": "Send Test Alert",
+            "native": "false"
+          },
+          {
+            "id": "RESTART",
+            "name": "Restart Plugin",
+            "native": "false"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "night",
+      "name": "Aurora Night",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Aurora",
+          "editor": "au_out"
+        },
+        {
+          "id": "GV1",
+          "name": "Highest Kp",
+          "editor": "au_kp"
+        },
+        {
+          "id": "GV2",
+          "name": "Solar Storm",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV3",
+          "name": "Cloud Cover",
+          "editor": "au_pct"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "now",
+      "name": "Aurora Now",
+      "icon": "Weather",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Aurora",
+          "editor": "au_out"
+        },
+        {
+          "id": "GV1",
+          "name": "Chance Overhead",
+          "editor": "au_pct"
+        },
+        {
+          "id": "GV2",
+          "name": "Kp Now",
+          "editor": "au_kp"
+        },
+        {
+          "id": "GV3",
+          "name": "Solar Storm",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV4",
+          "name": "Kp Needed Here",
+          "editor": "au_kp"
+        },
+        {
+          "id": "GV5",
+          "name": "Worth Going Out Tonight",
+          "editor": "au_worth"
+        },
+        {
+          "id": "GV6",
+          "name": "Best Night This Week",
+          "editor": "au_best"
+        },
+        {
+          "id": "GV7",
+          "name": "Hours of Darkness Tonight",
+          "editor": "au_hrs"
+        },
+        {
+          "id": "GV8",
+          "name": "Moon Lit Tonight",
+          "editor": "au_pct"
+        },
+        {
+          "id": "GV9",
+          "name": "Best Time Tonight",
+          "editor": "au_clock"
+        },
+        {
+          "id": "GV10",
+          "name": "Solar Wind Speed km per s",
+          "editor": "au_speed"
+        },
+        {
+          "id": "GV11",
+          "name": "Bz nT",
+          "editor": "au_bz"
+        },
+        {
+          "id": "GV12",
+          "name": "Aurora Surge",
+          "editor": "au_surge"
+        },
+        {
+          "id": "GV13",
+          "name": "Surge Minutes Away",
+          "editor": "au_min"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "space",
+      "name": "Space Weather",
+      "icon": "Weather",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Radio Blackout Now",
+          "editor": "au_rscale"
+        },
+        {
+          "id": "GV1",
+          "name": "Radiation Storm Now",
+          "editor": "au_sscale"
+        },
+        {
+          "id": "GV2",
+          "name": "Flare Class Now",
+          "editor": "au_flare"
+        },
+        {
+          "id": "GV3",
+          "name": "Flare Strength Now",
+          "editor": "au_flarenum"
+        },
+        {
+          "id": "GV4",
+          "name": "Biggest Flare 6 Hours",
+          "editor": "au_flare"
+        },
+        {
+          "id": "GV5",
+          "name": "Biggest Flare Strength",
+          "editor": "au_flarenum"
+        },
+        {
+          "id": "GV6",
+          "name": "Geomagnetic Storm Now",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV7",
+          "name": "Storm Forecast Tomorrow",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV8",
+          "name": "Storm Forecast In 2 Days",
+          "editor": "au_storm"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    }
+  ]
+}
