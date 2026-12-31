@@ -10,7 +10,7 @@ Aurora Watch sends UD Mobile alerts straight to your phone and can say them on y
 Aurora Watch tells you whether it is worth going out tonight to see the northern lights, and warns you when a solar wind surge is about to hit. It puts the aurora chance, the cloud cover forecast, the best hour to look and live solar wind readings into answers a program can use, from your own street address or ZIP code.
 
 - Features included in Sky Watch: everything in Aurora Watch is already built into Sky Watch, so Sky Watch owners do not need this plugin.
-- Want more than the northern lights? Sky Watch adds the Space Station and Tiangong passes, planets, the Moon, bright stars, meteor showers, rocket launches and eclipses, with the same UD Mobile and Alexa alerts: $5 after a 7-day free trial. https://github.com/macjeff/sky-watch-eisy
+- Want more than the northern lights? Sky Watch adds the Space Station and Tiangong passes, the planets, constellations, the Moon, bright stars, meteor showers, rocket launches and eclipses, with the same UD Mobile and Alexa alerts: $5 after a 7-day free trial. https://github.com/macjeff/sky-watch-eisy
 - Worth Going Out Tonight: Yes, Maybe, No Too Cloudy or No Aurora Expected, with the best hour to look.
 - Aurora surge warning from the NOAA solar wind satellite: Quiet, Building or Surge Likely, with the minutes until it reaches Earth.
 - Aurora now and the next three nights, with the Kp number, solar storm level, chance overhead and cloud cover.
