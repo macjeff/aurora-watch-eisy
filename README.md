@@ -45,3 +45,6 @@ Optional: alexa_device picks one Echo or speaker group by its name (for example 
 3. Open the Aurora Now node: Worth Going Out Tonight, the best time and the surge warning are there.
 
 Free.
+
+## Version 1.0.1 (December 31)
+Added "Incl. in Sky Watch" to the plugin description and help, so Sky Watch owners can see right away that they already have the northern lights. No change to how the plugin works.
